@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    image: pkmn-api-python
+    container_name: pkmn-api-python
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
